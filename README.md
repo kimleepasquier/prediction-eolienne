@@ -1,6 +1,6 @@
 # Prévision de la production d'une éolienne
 
-Projet de cours pour prendre en main les séries temporelles et des modèles de prédiction.
+Projet de cours réalisé en novembre 2025, pour prendre en main les séries temporelles et des modèles de prédiction (repris et amélioré en décembre 2026).
 
 **Question :** peut-on prévoir la production d'une éolienne 1 h, 6 h et 24 h à l'avance, et à partir de quand un modèle de machine learning est-il vraiment utile ?
 
@@ -25,12 +25,10 @@ Le modèle de référence reprend la dernière production connue. Les modèles d
 ## Lancer le projet
 
 1. Installer les bibliothèques : `pip install -r requirements.txt`
-2. Ouvrir `pasquier_kimlee_startandgo.ipynb` et cliquer sur « Run All ».
+2. Ouvrir `prevision_eoliennes.ipynb` et cliquer sur « Run All ».
 
 ## Données
 
 [Wind Power Generation Data (Kaggle)](https://www.kaggle.com/datasets/mubashirrahim/wind-power-generation-data-forecasting), licence CC0, fichier `Location1.csv`.
 
-## Aide de l'IA
-
-J'ai utilisé une IA pour corriger la méthode, ajouter le test à 6 h et 24 h et rédiger une partie des explications.
+J'ai utilisé une IA pour corriger la méthode, ajouter le test à 6 h et 24 hS.
